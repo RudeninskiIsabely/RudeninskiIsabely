@@ -29,12 +29,10 @@
 
 > 🚧 Meu grimório está sendo reescrito! Em breve, novos projetos aparecerão aqui. 🐉
 
-<!--
+
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| 🐉 [Nome do projeto](link) | Site de RPG com tema de mitologia | HTML, CSS, JS |
-| 🎓 [Nome do projeto](link) | Programa desenvolvido para a universidade | [Tecnologias] |
--->
+| 🐉 𝐀𝐂𝐀𝐌𝐏𝐀𝐌𝐄𝐍𝐓𝐎 𝐇𝐄𝐋𝐈𝐀𝐃𝐄 https://github.com/RudeninskiIsabely/acampamento-heliade | Site de RPG com tema de mitologia | HTML, CSS, JS |
 
 ---
 
